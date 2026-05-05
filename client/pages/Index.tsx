@@ -165,7 +165,7 @@ export default function Index() {
               Full-Suite HR & Labour Solutions
             </h2>
             <p className="text-lg text-muted-foreground">
-              Comprehensive services tailored to your business size and needs
+              Comprehensive services tailored to your business size and needs.
             </p>
           </div>
 
@@ -302,7 +302,7 @@ export default function Index() {
           </div>
 
           <p className="text-center text-sm text-muted-foreground mt-12">
-            All services available as retainer, project-based, or ad hoc engagements · Tailored to your business size and budget
+            All services available as retainer, project-based, or ad hoc engagements · Tailored to your business size and budget.
           </p>
         </div>
       </section>
@@ -315,7 +315,7 @@ export default function Index() {
               Current Vacancies
             </h2>
             <p className="text-lg text-muted-foreground">
-              Join our team and grow your career with GTK People Partners
+              Join our team and grow your career with GTK People Partners.
             </p>
           </div>
 
@@ -349,7 +349,7 @@ export default function Index() {
                 </p>
               </div>
 
-              <a href="mailto:info.gtkconsulting@gmail.com?subject=Application:%20Senior%20HR%20Consultant" className="text-primary hover:underline text-sm font-semibold">
+              <a href="mailto:info@gtkpeoplepartners.co.za?subject=Application:%20Senior%20HR%20Consultant" className="text-primary hover:underline text-sm font-semibold">
                 Apply Now →
               </a>
             </div>
@@ -382,7 +382,7 @@ export default function Index() {
                 </p>
               </div>
 
-              <a href="mailto:info.gtkconsulting@gmail.com?subject=Application:%20Labour%20Relations%20Officer" className="text-primary hover:underline text-sm font-semibold">
+              <a href="mailto:info@gtkpeoplepartners.co.za?subject=Application:%20Labour%20Relations%20Officer" className="text-primary hover:underline text-sm font-semibold">
                 Apply Now →
               </a>
             </div>
@@ -392,7 +392,7 @@ export default function Index() {
             <p className="text-muted-foreground mb-4">
               Don't see the right fit? We're always looking for talented individuals.
             </p>
-            <a href="mailto:careers@gtkconsulting@gmail.com" className="text-primary hover:underline font-semibold">
+            <a href="mailto:info@gtkpeoplepartners.co.za" className="text-primary hover:underline font-semibold">
               Send your CV and cover letter
             </a>
           </div>
@@ -475,7 +475,7 @@ export default function Index() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl">
             <h2 className="text-4xl md:text-5xl font-bold mb-12">
-              Our Director
+              The Director
             </h2>
             
             <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -554,8 +554,8 @@ export default function Index() {
                   <Mail className="w-5 h-5 text-primary" />
                   <span className="font-semibold">Email</span>
                 </div>
-                <a href="mailto:info.gtkconsulting@gmail.com" className="text-primary hover:underline text-sm">
-                  info.gtkconsulting@gmail.com
+                <a href="mailto:info@gtkpeoplepartners.co.za" className="text-primary hover:underline text-sm">
+                  info@gtkpeoplepartners.co.za
                 </a>
               </div>
 
