@@ -50,24 +50,24 @@ export default function ContactForm() {
     setState({ isSubmitting: true, isSuccess: false, error: "" });
 
     try {
-      const response = await fetch("/api/contact", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(formData),
-      });
+      // Build WhatsApp message with form data
+      const whatsappMessage = `Hello,
 
-      const data = await response.json();
+Name: ${formData.name}
+Email: ${formData.email}
+Phone: ${formData.phone}
 
-      if (!response.ok) {
-        setState({
-          isSubmitting: false,
-          isSuccess: false,
-          error: data.message || "An error occurred. Please try again.",
-        });
-        return;
-      }
+Subject: ${formData.subject}
+
+Message:
+${formData.message}`;
+
+      // Encode message for WhatsApp URL
+      const encodedMessage = encodeURIComponent(whatsappMessage);
+      const whatsappURL = `https://wa.me/27786063749?text=${encodedMessage}`;
+
+      // Open WhatsApp in a new tab
+      window.open(whatsappURL, "_blank");
 
       // Reset form on success
       setFormData({
@@ -109,7 +109,7 @@ export default function ContactForm() {
           <div>
             <p className="font-semibold text-green-500">Success!</p>
             <p className="text-sm text-green-400">
-              Thank you for your message. We will get back to you within 24 hours.
+              Your message has been prepared and WhatsApp is opening. We will respond within 24 hours.
             </p>
           </div>
         </div>
