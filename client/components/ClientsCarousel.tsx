@@ -6,7 +6,11 @@ export default function ClientsCarousel() {
 
   const clients = [
     {
-      name: "New Africa",
+      name: "Wec Assist",
+      logo: "https://cdn.builder.io/api/v1/image/assets%2Faf68e484decf46379ccbfc0f4be45e74%2Fa2c67572011a45b9b0979e72c5aa5d01?format=webp&width=800&height=1200",
+    },
+    {
+      name: "Hewi-Africa",
       logo: "https://cdn.builder.io/api/v1/image/assets%2F1767ae7c4b504b479256eb8b0d95e4d0%2F17f0ba0242ca4a8aae7cfcbc85d899c3?format=webp&width=800&height=1200",
     },
     {

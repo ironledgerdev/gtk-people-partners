@@ -593,7 +593,17 @@ export default function Index() {
             {/* Contact Form */}
             <div className="bg-card rounded-lg p-8 md:p-12 border border-border">
               <h3 className="text-2xl font-bold mb-6">Send us a Message</h3>
-              <ContactForm />
+              <div className="space-y-6">
+                <a
+                  href="https://wa.me/27786063749"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:opacity-90 transition flex items-center justify-center gap-2"
+                >
+                  <MessageCircle className="w-4 h-4" />
+                  Message Us on WhatsApp
+                </a>
+              </div>
             </div>
           </div>
         </div>
