@@ -319,70 +319,327 @@ export default function Index() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-6 max-w-4xl">
-            {/* Example Vacancy Card */}
+          <div className="grid md:grid-cols-2 gap-6">
+            {/* Sales & Operations Administrator */}
             <div className="bg-card rounded-lg p-6 border border-border hover:border-primary transition group">
               <div className="flex items-start justify-between mb-4">
                 <div>
-                  <h3 className="text-xl font-bold mb-2">Senior HR Consultant</h3>
-                  <p className="text-sm text-primary font-semibold">Johannesburg</p>
+                  <h3 className="text-xl font-bold mb-2">Sales & Operations Administrator</h3>
+                  <p className="text-sm text-primary font-semibold">Johannesburg North</p>
                 </div>
                 <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Full-time</span>
               </div>
 
               <p className="text-muted-foreground text-sm mb-4">
-                Experienced HR professional with 5+ years in consulting. Strong knowledge of labour law and ability to manage multiple client engagements.
+                Control-tower position for mining & industrial sector. Manage quotations, procurement, CRM/ERP systems, invoicing, and HR admin across departments.
               </p>
 
               <div className="space-y-2 text-sm text-muted-foreground mb-4">
                 <p className="flex items-start gap-2">
                   <span className="text-primary mt-1">•</span>
-                  <span>Bachelor's degree in HR or related field</span>
+                  <span>5–10 years' admin/sales support/HR experience</span>
                 </p>
                 <p className="flex items-start gap-2">
                   <span className="text-primary mt-1">•</span>
-                  <span>5+ years HR consulting experience</span>
+                  <span>CRM/ERP systems and MS Office proficiency</span>
                 </p>
                 <p className="flex items-start gap-2">
                   <span className="text-primary mt-1">•</span>
-                  <span>Knowledge of SA labour law</span>
+                  <span>Valid driver's licence and diploma/degree</span>
                 </p>
               </div>
 
-              <a href="mailto:info@gtkpeoplepartners.co.za?subject=Application:%20Senior%20HR%20Consultant" className="text-primary hover:underline text-sm font-semibold">
+              <div className="mb-4 font-semibold text-sm text-primary">R25,000 CTC • Immediate start</div>
+
+              <a href="mailto:recruitment@gtkpeoplepartners.co.za?subject=Application:%20Sales%20&%20Operations%20Administrator" className="text-primary hover:underline text-sm font-semibold">
                 Apply Now →
               </a>
             </div>
 
+            {/* Technical Sales Specialist */}
             <div className="bg-card rounded-lg p-6 border border-border hover:border-primary transition group">
               <div className="flex items-start justify-between mb-4">
                 <div>
-                  <h3 className="text-xl font-bold mb-2">Labour Relations Officer</h3>
-                  <p className="text-sm text-primary font-semibold">Johannesburg</p>
+                  <h3 className="text-xl font-bold mb-2">Technical Sales Specialist</h3>
+                  <p className="text-sm text-primary font-semibold">Johannesburg North</p>
                 </div>
                 <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Full-time</span>
               </div>
 
               <p className="text-muted-foreground text-sm mb-4">
-                Proactive professional to support labour relations matters, disciplinary processes, and employee grievances with detailed documentation.
+                Seasoned sales hunter for mining & industrial sector. Hunt new business, build pipeline, close deals, and own key client relationships.
               </p>
 
               <div className="space-y-2 text-sm text-muted-foreground mb-4">
                 <p className="flex items-start gap-2">
                   <span className="text-primary mt-1">•</span>
-                  <span>3+ years experience in labour relations</span>
+                  <span>5–10 years' sales/business development experience</span>
                 </p>
                 <p className="flex items-start gap-2">
                   <span className="text-primary mt-1">•</span>
-                  <span>Strong writing and documentation skills</span>
+                  <span>Technical/industrial sales background preferred</span>
                 </p>
                 <p className="flex items-start gap-2">
                   <span className="text-primary mt-1">•</span>
-                  <span>Excellent organizational abilities</span>
+                  <span>Valid driver's licence with diploma/degree</span>
                 </p>
               </div>
 
-              <a href="mailto:info@gtkpeoplepartners.co.za?subject=Application:%20Labour%20Relations%20Officer" className="text-primary hover:underline text-sm font-semibold">
+              <div className="mb-4 font-semibold text-sm text-primary">R30,000 CTC • Immediate start</div>
+
+              <a href="mailto:recruitment@gtkpeoplepartners.co.za?subject=Application:%20Technical%20Sales%20Specialist" className="text-primary hover:underline text-sm font-semibold">
+                Apply Now →
+              </a>
+            </div>
+
+            {/* Car Sales Executive */}
+            <div className="bg-card rounded-lg p-6 border border-border hover:border-primary transition group">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <h3 className="text-xl font-bold mb-2">Car Sales Executive</h3>
+                  <p className="text-sm text-primary font-semibold">Vorna Valley, Midrand</p>
+                </div>
+                <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Full-time</span>
+              </div>
+
+              <p className="text-muted-foreground text-sm mb-4">
+                Target-driven car sales role. Engage leads, guide through sales journey, and exceed monthly targets in a fast-paced dealership environment.
+              </p>
+
+              <div className="space-y-2 text-sm text-muted-foreground mb-4">
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Vehicle sales experience advantageous</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Strong negotiation and closing skills</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Valid driver's licence and excellent presentation</span>
+                </p>
+              </div>
+
+              <div className="mb-4 font-semibold text-sm text-primary">Negotiable • Uncapped earning potential</div>
+
+              <a href="mailto:recruitment@gtkpeoplepartners.co.za?subject=Application:%20Car%20Sales%20Executive" className="text-primary hover:underline text-sm font-semibold">
+                Apply Now →
+              </a>
+            </div>
+
+            {/* Operations Manager - Ride-Hailing */}
+            <div className="bg-card rounded-lg p-6 border border-border hover:border-primary transition group">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <h3 className="text-xl font-bold mb-2">Operations Manager</h3>
+                  <p className="text-sm text-primary font-semibold">Vorna Valley, Midrand</p>
+                </div>
+                <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Full-time</span>
+              </div>
+
+              <p className="text-muted-foreground text-sm mb-4">
+                Lead operations across rental, rent-to-own, and sales. Essential expertise in Bolt and Uber driver/vehicle operations and compliance.
+              </p>
+
+              <div className="space-y-2 text-sm text-muted-foreground mb-4">
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Operations management in vehicle/fleet environments</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>In-depth Bolt/Uber knowledge essential</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Leadership skills and valid driver's licence</span>
+                </p>
+              </div>
+
+              <div className="mb-4 font-semibold text-sm text-primary">Negotiable • Closing 15 August 2026</div>
+
+              <a href="mailto:recruitment@gtkpeoplepartners.co.za?subject=Application:%20Operations%20Manager" className="text-primary hover:underline text-sm font-semibold">
+                Apply Now →
+              </a>
+            </div>
+
+            {/* Sales Manager */}
+            <div className="bg-card rounded-lg p-6 border border-border hover:border-primary transition group">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <h3 className="text-xl font-bold mb-2">Sales Manager</h3>
+                  <p className="text-sm text-primary font-semibold">Vorna Valley, Midrand</p>
+                </div>
+                <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Full-time</span>
+              </div>
+
+              <p className="text-muted-foreground text-sm mb-4">
+                Lead and inspire sales team across rentals, rent-to-own, and vehicle sales. Drive performance and build high-performing culture.
+              </p>
+
+              <div className="space-y-2 text-sm text-muted-foreground mb-4">
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Proven Sales Manager or senior sales leadership role</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Strong track record of exceeding sales targets</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Excellent leadership and coaching skills</span>
+                </p>
+              </div>
+
+              <div className="mb-4 font-semibold text-sm text-primary">Negotiable • Closing 15 August 2026</div>
+
+              <a href="mailto:recruitment@gtkpeoplepartners.co.za?subject=Application:%20Sales%20Manager" className="text-primary hover:underline text-sm font-semibold">
+                Apply Now →
+              </a>
+            </div>
+
+            {/* Systems Manager */}
+            <div className="bg-card rounded-lg p-6 border border-border hover:border-primary transition group">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <h3 className="text-xl font-bold mb-2">Systems Manager</h3>
+                  <p className="text-sm text-primary font-semibold">Vorna Valley, Midrand</p>
+                </div>
+                <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Full-time</span>
+              </div>
+
+              <p className="text-muted-foreground text-sm mb-4">
+                Own and optimise business systems across rentals, rent-to-own, and sales. Drive efficiency, improve processes, and ensure data integrity.
+              </p>
+
+              <div className="space-y-2 text-sm text-muted-foreground mb-4">
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Systems administration/management experience</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>CRM, DMS, or fleet management systems knowledge</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Strong analytical and troubleshooting skills</span>
+                </p>
+              </div>
+
+              <div className="mb-4 font-semibold text-sm text-primary">Negotiable • Closing 15 August 2026</div>
+
+              <a href="mailto:recruitment@gtkpeoplepartners.co.za?subject=Application:%20Systems%20Manager" className="text-primary hover:underline text-sm font-semibold">
+                Apply Now →
+              </a>
+            </div>
+
+            {/* Driver */}
+            <div className="bg-card rounded-lg p-6 border border-border hover:border-primary transition group">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <h3 className="text-xl font-bold mb-2">Driver</h3>
+                  <p className="text-sm text-primary font-semibold">Vorna Valley, Midrand</p>
+                </div>
+                <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Full-time</span>
+              </div>
+
+              <p className="text-muted-foreground text-sm mb-4">
+                Professional driver for vehicle collections, deliveries, and transfers. Support branch operations with safe driving and punctuality.
+              </p>
+
+              <div className="space-y-2 text-sm text-muted-foreground mb-4">
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Valid driver's licence with clean driving record (Code 8 minimum)</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Knowledge of greater Johannesburg/Midrand</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Reliable, trustworthy, professional manner</span>
+                </p>
+              </div>
+
+              <div className="mb-4 font-semibold text-sm text-primary">Negotiable • Closing 15 August 2026</div>
+
+              <a href="mailto:recruitment@gtkpeoplepartners.co.za?subject=Application:%20Driver" className="text-primary hover:underline text-sm font-semibold">
+                Apply Now →
+              </a>
+            </div>
+
+            {/* Security Operations Manager */}
+            <div className="bg-card rounded-lg p-6 border border-border hover:border-primary transition group">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <h3 className="text-xl font-bold mb-2">Security Operations Manager</h3>
+                  <p className="text-sm text-primary font-semibold">Gauteng (Sandton Head Office)</p>
+                </div>
+                <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Full-time</span>
+              </div>
+
+              <p className="text-muted-foreground text-sm mb-4">
+                Oversee multi-site security operations. PSIRA-registered role managing National Key Point compliance and site-based security teams.
+              </p>
+
+              <div className="space-y-2 text-sm text-muted-foreground mb-4">
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>PSIRA registered with Grade A Firearm Certificate</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>National Key Points legislation knowledge</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>5+ years' ops manager in multi-site environment</span>
+                </p>
+              </div>
+
+              <div className="mb-4 font-semibold text-sm text-primary">Attractive & Negotiable • Closing 15 July 2026</div>
+
+              <a href="mailto:recruitments@excellentsecurity.co.za?subject=Application:%20Security%20Operations%20Manager" className="text-primary hover:underline text-sm font-semibold">
+                Apply Now →
+              </a>
+            </div>
+
+            {/* Close Protection Officer */}
+            <div className="bg-card rounded-lg p-6 border border-border hover:border-primary transition group">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <h3 className="text-xl font-bold mb-2">Close Protection Officer</h3>
+                  <p className="text-sm text-primary font-semibold">Sandton</p>
+                </div>
+                <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Full-time</span>
+              </div>
+
+              <p className="text-muted-foreground text-sm mb-4">
+                Safeguard high-ranking principals. Conduct risk assessments, maintain situational awareness, and ensure absolute discretion and professionalism.
+              </p>
+
+              <div className="space-y-2 text-sm text-muted-foreground mb-4">
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>5+ years' CPO experience guarding high-profile individuals</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Current valid firearm competency certificate</span>
+                </p>
+                <p className="flex items-start gap-2">
+                  <span className="text-primary mt-1">•</span>
+                  <span>Fit, alert, mature, and willing to work CPO hours</span>
+                </p>
+              </div>
+
+              <div className="mb-4 font-semibold text-sm text-primary">Attractive & Negotiable • Closing 15 July 2026</div>
+
+              <a href="mailto:recruitments@excellentsecurity.co.za?subject=Application:%20Close%20Protection%20Officer" className="text-primary hover:underline text-sm font-semibold">
                 Apply Now →
               </a>
             </div>
