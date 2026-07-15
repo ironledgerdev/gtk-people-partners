@@ -41,7 +41,7 @@ export default function Index() {
           <nav className="hidden md:flex items-center gap-8">
             <a href="#services" onClick={(e) => handleSmoothScroll(e, "services")} className="text-sm hover:text-primary transition relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full">Services</a>
             <a href="#why-us" onClick={(e) => handleSmoothScroll(e, "why-us")} className="text-sm hover:text-primary transition relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full">Why GTK</a>
-            <a href="#vacancies" onClick={(e) => handleSmoothScroll(e, "vacancies")} className="text-sm hover:text-primary transition relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full">Vacancies</a>
+            <Link to="/vacancies" className="text-sm hover:text-primary transition relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full">Vacancies</Link>
             <Link to="/about" className="text-sm hover:text-primary transition relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full">About Us</Link>
             <a href="#contact" onClick={(e) => handleSmoothScroll(e, "contact")} className="text-sm hover:text-primary transition relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full">Contact</a>
           </nav>
@@ -77,13 +77,13 @@ export default function Index() {
               >
                 Why GTK
               </a>
-              <a
-                href="#vacancies"
-                onClick={(e) => handleSmoothScroll(e, "vacancies")}
+              <Link
+                to="/vacancies"
+                onClick={() => setMobileMenuOpen(false)}
                 className="text-sm py-2 hover:text-primary transition"
               >
                 Vacancies
-              </a>
+              </Link>
               <Link
                 to="/about"
                 onClick={() => setMobileMenuOpen(false)}
@@ -315,86 +315,77 @@ export default function Index() {
               Current Vacancies
             </h2>
             <p className="text-lg text-muted-foreground">
-              Join our team and grow your career with GTK People Partners.
+              We're hiring across GTK and our partner companies. Find your next opportunity in mining, industrial, security, and automotive sectors.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-6 max-w-4xl">
-            {/* Example Vacancy Card */}
-            <div className="bg-card rounded-lg p-6 border border-border hover:border-primary transition group">
-              <div className="flex items-start justify-between mb-4">
-                <div>
-                  <h3 className="text-xl font-bold mb-2">Senior HR Consultant</h3>
-                  <p className="text-sm text-primary font-semibold">Johannesburg</p>
-                </div>
-                <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Full-time</span>
-              </div>
-
-              <p className="text-muted-foreground text-sm mb-4">
-                Experienced HR professional with 5+ years in consulting. Strong knowledge of labour law and ability to manage multiple client engagements.
-              </p>
-
-              <div className="space-y-2 text-sm text-muted-foreground mb-4">
-                <p className="flex items-start gap-2">
-                  <span className="text-primary mt-1">•</span>
-                  <span>Bachelor's degree in HR or related field</span>
-                </p>
-                <p className="flex items-start gap-2">
-                  <span className="text-primary mt-1">•</span>
-                  <span>5+ years HR consulting experience</span>
-                </p>
-                <p className="flex items-start gap-2">
-                  <span className="text-primary mt-1">•</span>
-                  <span>Knowledge of SA labour law</span>
-                </p>
-              </div>
-
-              <a href="mailto:info@gtkpeoplepartners.co.za?subject=Application:%20Senior%20HR%20Consultant" className="text-primary hover:underline text-sm font-semibold">
-                Apply Now →
-              </a>
-            </div>
-
-            <div className="bg-card rounded-lg p-6 border border-border hover:border-primary transition group">
-              <div className="flex items-start justify-between mb-4">
-                <div>
-                  <h3 className="text-xl font-bold mb-2">Labour Relations Officer</h3>
-                  <p className="text-sm text-primary font-semibold">Johannesburg</p>
-                </div>
-                <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Full-time</span>
-              </div>
-
-              <p className="text-muted-foreground text-sm mb-4">
-                Proactive professional to support labour relations matters, disciplinary processes, and employee grievances with detailed documentation.
-              </p>
-
-              <div className="space-y-2 text-sm text-muted-foreground mb-4">
-                <p className="flex items-start gap-2">
-                  <span className="text-primary mt-1">•</span>
-                  <span>3+ years experience in labour relations</span>
-                </p>
-                <p className="flex items-start gap-2">
-                  <span className="text-primary mt-1">•</span>
-                  <span>Strong writing and documentation skills</span>
-                </p>
-                <p className="flex items-start gap-2">
-                  <span className="text-primary mt-1">•</span>
-                  <span>Excellent organizational abilities</span>
-                </p>
-              </div>
-
-              <a href="mailto:info@gtkpeoplepartners.co.za?subject=Application:%20Labour%20Relations%20Officer" className="text-primary hover:underline text-sm font-semibold">
-                Apply Now →
-              </a>
-            </div>
+          <div className="bg-gradient-to-r from-primary/10 to-primary/5 rounded-lg p-8 md:p-12 border border-primary/20 text-center mb-16">
+            <h3 className="text-2xl font-bold mb-4">9 Open Positions</h3>
+            <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
+              Browse all current vacancies across Sales, Admin, Operations, and Security roles. Competitive salaries, diverse roles, and immediate starts available.
+            </p>
+            <Link to="/vacancies" className="inline-block px-8 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:opacity-90 transition">
+              View All Vacancies
+            </Link>
           </div>
 
-          <div className="mt-12 p-8 bg-card rounded-lg border border-border text-center">
-            <p className="text-muted-foreground mb-4">
-              Don't see the right fit? We're always looking for talented individuals.
-            </p>
-            <a href="mailto:info@gtkpeoplepartners.co.za" className="text-primary hover:underline font-semibold">
-              Send your CV and cover letter
-            </a>
+          <div className="max-w-4xl mx-auto">
+            <h3 className="text-xl font-bold mb-6">Latest Openings</h3>
+            <div className="grid md:grid-cols-2 gap-4 mb-12">
+              <Link to="/vacancies" className="bg-card rounded-lg p-5 border border-border hover:border-primary transition group">
+                <div className="flex items-start justify-between mb-3">
+                  <div>
+                    <h4 className="font-bold mb-1">Sales & Operations Administrator</h4>
+                    <p className="text-sm text-primary font-semibold">GTK People Partners</p>
+                  </div>
+                  <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium whitespace-nowrap flex-shrink-0">Admin</span>
+                </div>
+                <p className="text-muted-foreground text-xs mb-2">Johannesburg North · R25,000 CTC</p>
+                <p className="text-muted-foreground text-sm line-clamp-2">Control-tower position managing quotes, procurement, and HR files across departments.</p>
+              </Link>
+
+              <Link to="/vacancies" className="bg-card rounded-lg p-5 border border-border hover:border-primary transition group">
+                <div className="flex items-start justify-between mb-3">
+                  <div>
+                    <h4 className="font-bold mb-1">Technical Sales Specialist</h4>
+                    <p className="text-sm text-primary font-semibold">GTK People Partners</p>
+                  </div>
+                  <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Sales</span>
+                </div>
+                <p className="text-muted-foreground text-xs mb-2">Johannesburg North · R30,000 CTC</p>
+                <p className="text-muted-foreground text-sm line-clamp-2">Half engineer, half closer. Hunt and close mining & industrial sector deals.</p>
+              </Link>
+
+              <Link to="/vacancies" className="bg-card rounded-lg p-5 border border-border hover:border-primary transition group">
+                <div className="flex items-start justify-between mb-3">
+                  <div>
+                    <h4 className="font-bold mb-1">Car Sales Executive</h4>
+                    <p className="text-sm text-primary font-semibold">Vorna Valley Car Rental & Sales</p>
+                  </div>
+                  <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Sales</span>
+                </div>
+                <p className="text-muted-foreground text-xs mb-2">Midrand · Negotiable</p>
+                <p className="text-muted-foreground text-sm line-clamp-2">Target-driven sales on a busy dealership floor selling new and pre-owned vehicles.</p>
+              </Link>
+
+              <Link to="/vacancies" className="bg-card rounded-lg p-5 border border-border hover:border-primary transition group">
+                <div className="flex items-start justify-between mb-3">
+                  <div>
+                    <h4 className="font-bold mb-1">Operations Manager (Ride-Hailing)</h4>
+                    <p className="text-sm text-primary font-semibold">Vorna Valley Car Rental & Sales</p>
+                  </div>
+                  <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">Operations</span>
+                </div>
+                <p className="text-muted-foreground text-xs mb-2">Midrand · Negotiable</p>
+                <p className="text-muted-foreground text-sm line-clamp-2">Lead operations across rentals, rent-to-own, and sales with Bolt/Uber expertise.</p>
+              </Link>
+            </div>
+
+            <div className="text-center">
+              <Link to="/vacancies" className="inline-block px-6 py-2 text-primary font-semibold hover:underline">
+                View All 9 Positions →
+              </Link>
+            </div>
           </div>
         </div>
       </section>

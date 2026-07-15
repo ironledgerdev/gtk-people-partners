@@ -9,6 +9,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import About from "./pages/About";
+import Vacancies from "./pages/Vacancies";
 import LabourRelations from "./pages/services/LabourRelations";
 import ComplianceAdvisory from "./pages/services/ComplianceAdvisory";
 import HRStrategy from "./pages/services/HRStrategy";
@@ -26,6 +27,7 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/about" element={<About />} />
+          <Route path="/vacancies" element={<Vacancies />} />
           <Route path="/services/labour-relations" element={<LabourRelations />} />
           <Route path="/services/compliance-advisory" element={<ComplianceAdvisory />} />
           <Route path="/services/hr-strategy" element={<HRStrategy />} />
